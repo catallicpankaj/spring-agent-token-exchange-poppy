@@ -1,0 +1,25 @@
+server:
+  port: 9000
+
+spring:
+  application:
+    name: auth-server
+  security:
+    user:
+      # The demo customer. Sign in with maya / password.
+      name: maya
+      password: "{noop}password"
+      roles: CUSTOMER
+
+bank:
+  issuer: http://localhost:9000
+  front-door: http://localhost:8080
+  internal-token-ttl: 5m
+  transfer-limit: "500.00"
+  personal-agent:
+    client-id: https://agent.example/agent.json
+    jwks-uri: http://localhost:8099/jwks.json
+    redirect-uri: http://127.0.0.1:8099/callback
+  # Demo secrets. Do not reuse them anywhere.
+  agent-host-secret: "{noop}agent-host-secret"
+  legacy-agent-host-secret: "{noop}legacy-agent-host-secret"

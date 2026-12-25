@@ -1,0 +1,70 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: agent-host
+  ai:
+    model:
+      chat: none # ScriptedChatModel answers unless the real-llm profile is on
+
+bank:
+  issuer: http://localhost:9000
+  domain: localhost:8080
+  public-url: http://localhost:8080
+  transactions-url: http://localhost:8081
+  payments-url: http://localhost:8082
+  max-tool-calls: 5
+  client:
+    id: agent-host
+    secret: agent-host-secret # demo secret
+  behavior:
+    enabled: true
+    max-list-calls: 10
+    window: 1m
+    session-ttl: 10m
+
+---
+# Trap 1: one broad service credential for every customer.
+spring:
+  config:
+    activate:
+      on-profile: trap-shared-credential
+
+server:
+  port: 8280
+
+bank:
+  transactions-url: http://localhost:8281
+  payments-url: http://localhost:8282
+  client:
+    id: legacy-agent-host
+    secret: legacy-agent-host-secret
+
+---
+# Trap 2: the customer's own token is passed straight through.
+spring:
+  config:
+    activate:
+      on-profile: trap-over-scoped-token
+
+server:
+  port: 8290
+
+bank:
+  transactions-url: http://localhost:8281
+  payments-url: http://localhost:8282
+
+---
+# Uses a real model. Needs ANTHROPIC_API_KEY.
+spring:
+  config:
+    activate:
+      on-profile: real-llm
+  ai:
+    model:
+      chat: anthropic
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        model: ${ANTHROPIC_MODEL:claude-opus-5-6}

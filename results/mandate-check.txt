@@ -1,0 +1,493 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
+# VM invoker: /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Sampling time
+# Benchmark: com.example.bank.mandate.MandateCheckBenchmark.decodeAndCheckMandate
+
+# Run progress: 0.00% complete, ETA 00:00:48
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 35.981 ±(99.9%) 1.442 us/op
+# Warmup Iteration   2: 26.486 ±(99.9%) 0.295 us/op
+# Warmup Iteration   3: 26.273 ±(99.9%) 0.384 us/op
+Iteration   1: 26.153 ±(99.9%) 0.354 us/op
+                 p0.00:   25.024 us/op
+                 p0.50:   25.568 us/op
+                 p0.90:   28.224 us/op
+                 p0.95:   28.576 us/op
+                 p0.99:   29.696 us/op
+                 p0.999:  37.115 us/op
+                 p0.9999: 1202.881 us/op
+                 p1.00:   1740.800 us/op
+
+Iteration   2: 26.348 ±(99.9%) 0.403 us/op
+                 p0.00:   25.024 us/op
+                 p0.50:   25.600 us/op
+                 p0.90:   28.352 us/op
+                 p0.95:   28.704 us/op
+                 p0.99:   33.856 us/op
+                 p0.999:  37.056 us/op
+                 p0.9999: 1657.607 us/op
+                 p1.00:   1685.504 us/op
+
+Iteration   3: 26.294 ±(99.9%) 0.207 us/op
+                 p0.00:   25.024 us/op
+                 p0.50:   25.664 us/op
+                 p0.90:   28.448 us/op
+                 p0.95:   28.768 us/op
+                 p0.99:   34.024 us/op
+                 p0.999:  37.677 us/op
+                 p0.9999: 190.597 us/op
+                 p1.00:   1196.032 us/op
+
+Iteration   4: 26.464 ±(99.9%) 0.309 us/op
+                 p0.00:   25.056 us/op
+                 p0.50:   25.696 us/op
+                 p0.90:   28.512 us/op
+                 p0.95:   28.992 us/op
+                 p0.99:   35.466 us/op
+                 p0.999:  56.908 us/op
+                 p0.9999: 306.526 us/op
+                 p1.00:   1773.568 us/op
+
+Iteration   5: 26.988 ±(99.9%) 0.157 us/op
+                 p0.00:   25.056 us/op
+                 p0.50:   25.760 us/op
+                 p0.90:   29.280 us/op
+                 p0.95:   32.160 us/op
+                 p0.99:   37.932 us/op
+                 p0.999:  77.902 us/op
+                 p0.9999: 307.584 us/op
+                 p1.00:   721.920 us/op
+
+
+# Run progress: 16.67% complete, ETA 00:00:41
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 36.356 ±(99.9%) 1.360 us/op
+# Warmup Iteration   2: 26.666 ±(99.9%) 0.408 us/op
+# Warmup Iteration   3: 26.783 ±(99.9%) 0.404 us/op
+Iteration   1: 28.325 ±(99.9%) 0.561 us/op
+                 p0.00:   24.896 us/op
+                 p0.50:   28.064 us/op
+                 p0.90:   29.568 us/op
+                 p0.95:   30.912 us/op
+                 p0.99:   40.976 us/op
+                 p0.999:  126.608 us/op
+                 p0.9999: 1539.968 us/op
+                 p1.00:   1660.928 us/op
+
+Iteration   2: 26.482 ±(99.9%) 0.403 us/op
+                 p0.00:   24.928 us/op
+                 p0.50:   25.600 us/op
+                 p0.90:   28.480 us/op
+                 p0.95:   28.736 us/op
+                 p0.99:   32.480 us/op
+                 p0.999:  41.225 us/op
+                 p0.9999: 1649.089 us/op
+                 p1.00:   1671.168 us/op
+
+Iteration   3: 26.861 ±(99.9%) 0.227 us/op
+                 p0.00:   24.896 us/op
+                 p0.50:   25.728 us/op
+                 p0.90:   29.120 us/op
+                 p0.95:   29.440 us/op
+                 p0.99:   34.688 us/op
+                 p0.999:  57.045 us/op
+                 p0.9999: 285.094 us/op
+                 p1.00:   1257.472 us/op
+
+Iteration   4: 26.711 ±(99.9%) 0.381 us/op
+                 p0.00:   24.864 us/op
+                 p0.50:   25.664 us/op
+                 p0.90:   28.704 us/op
+                 p0.95:   29.792 us/op
+                 p0.99:   35.584 us/op
+                 p0.999:  50.947 us/op
+                 p0.9999: 1452.456 us/op
+                 p1.00:   1665.024 us/op
+
+Iteration   5: 26.458 ±(99.9%) 0.156 us/op
+                 p0.00:   24.928 us/op
+                 p0.50:   25.664 us/op
+                 p0.90:   28.512 us/op
+                 p0.95:   28.768 us/op
+                 p0.99:   32.106 us/op
+                 p0.999:  42.700 us/op
+                 p0.9999: 615.397 us/op
+                 p1.00:   660.480 us/op
+
+
+# Run progress: 33.33% complete, ETA 00:00:33
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 36.670 ±(99.9%) 1.503 us/op
+# Warmup Iteration   2: 27.104 ±(99.9%) 0.447 us/op
+# Warmup Iteration   3: 26.805 ±(99.9%) 0.381 us/op
+Iteration   1: 26.725 ±(99.9%) 0.454 us/op
+                 p0.00:   24.992 us/op
+                 p0.50:   25.696 us/op
+                 p0.90:   28.608 us/op
+                 p0.95:   28.928 us/op
+                 p0.99:   35.287 us/op
+                 p0.999:  46.272 us/op
+                 p0.9999: 1521.756 us/op
+                 p1.00:   1554.432 us/op
+
+Iteration   2: 26.552 ±(99.9%) 0.288 us/op
+                 p0.00:   24.992 us/op
+                 p0.50:   25.664 us/op
+                 p0.90:   28.576 us/op
+                 p0.95:   28.864 us/op
+                 p0.99:   33.468 us/op
+                 p0.999:  46.960 us/op
+                 p0.9999: 304.682 us/op
+                 p1.00:   1654.784 us/op
+
+Iteration   3: 27.182 ±(99.9%) 0.418 us/op
+                 p0.00:   25.024 us/op
+                 p0.50:   25.856 us/op
+                 p0.90:   29.184 us/op
+                 p0.95:   30.720 us/op
+                 p0.99:   36.928 us/op
+                 p0.999:  71.124 us/op
+                 p0.9999: 1636.263 us/op
+                 p1.00:   1658.880 us/op
+
+Iteration   4: 27.163 ±(99.9%) 0.356 us/op
+                 p0.00:   24.992 us/op
+                 p0.50:   25.856 us/op
+                 p0.90:   28.928 us/op
+                 p0.95:   30.560 us/op
+                 p0.99:   37.607 us/op
+                 p0.999:  79.920 us/op
+                 p0.9999: 1232.449 us/op
+                 p1.00:   1576.960 us/op
+
+Iteration   5: 26.776 ±(99.9%) 0.130 us/op
+                 p0.00:   25.024 us/op
+                 p0.50:   25.824 us/op
+                 p0.90:   28.736 us/op
+                 p0.95:   29.056 us/op
+                 p0.99:   36.208 us/op
+                 p0.999:  50.851 us/op
+                 p0.9999: 157.651 us/op
+                 p1.00:   700.416 us/op
+
+
+
+Result "com.example.bank.mandate.MandateCheckBenchmark.decodeAndCheckMandate":
+  N = 281782
+  mean =     26.757 ±(99.9%) 0.088 us/op
+
+  Histogram, us/op:
+    [   0.000,  125.000) = 281721 
+    [ 125.000,  250.000) = 31 
+    [ 250.000,  375.000) = 0 
+    [ 375.000,  500.000) = 3 
+    [ 500.000,  625.000) = 1 
+    [ 625.000,  750.000) = 3 
+    [ 750.000,  875.000) = 0 
+    [ 875.000, 1000.000) = 0 
+    [1000.000, 1125.000) = 0 
+    [1125.000, 1250.000) = 4 
+    [1250.000, 1375.000) = 1 
+    [1375.000, 1500.000) = 3 
+    [1500.000, 1625.000) = 4 
+    [1625.000, 1750.000) = 10 
+    [1750.000, 1875.000) = 1 
+
+  Percentiles, us/op:
+      p(0.0000) =     24.864 us/op
+     p(50.0000) =     25.696 us/op
+     p(90.0000) =     28.832 us/op
+     p(95.0000) =     29.408 us/op
+     p(99.0000) =     35.776 us/op
+     p(99.9000) =     59.292 us/op
+     p(99.9900) =    433.763 us/op
+     p(99.9990) =   1695.577 us/op
+     p(99.9999) =   1773.568 us/op
+    p(100.0000) =   1773.568 us/op
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
+# VM invoker: /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Sampling time
+# Benchmark: com.example.bank.mandate.MandateCheckBenchmark.decodeOnly
+
+# Run progress: 50.00% complete, ETA 00:00:25
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 33.823 ±(99.9%) 0.942 us/op
+# Warmup Iteration   2: 26.975 ±(99.9%) 0.442 us/op
+# Warmup Iteration   3: 26.770 ±(99.9%) 0.249 us/op
+Iteration   1: 26.137 ±(99.9%) 0.247 us/op
+                 p0.00:   24.608 us/op
+                 p0.50:   25.056 us/op
+                 p0.90:   27.936 us/op
+                 p0.95:   28.224 us/op
+                 p0.99:   34.737 us/op
+                 p0.999:  43.811 us/op
+                 p0.9999: 184.808 us/op
+                 p1.00:   1435.648 us/op
+
+Iteration   2: 26.251 ±(99.9%) 0.405 us/op
+                 p0.00:   24.448 us/op
+                 p0.50:   25.024 us/op
+                 p0.90:   27.904 us/op
+                 p0.95:   28.352 us/op
+                 p0.99:   35.328 us/op
+                 p0.999:  46.250 us/op
+                 p0.9999: 1655.783 us/op
+                 p1.00:   1685.504 us/op
+
+Iteration   3: 26.965 ±(99.9%) 0.533 us/op
+                 p0.00:   24.576 us/op
+                 p0.50:   25.120 us/op
+                 p0.90:   28.640 us/op
+                 p0.95:   30.784 us/op
+                 p0.99:   39.040 us/op
+                 p0.999:  122.766 us/op
+                 p0.9999: 1670.822 us/op
+                 p1.00:   1810.432 us/op
+
+Iteration   4: 27.346 ±(99.9%) 0.379 us/op
+                 p0.00:   24.512 us/op
+                 p0.50:   25.280 us/op
+                 p0.90:   29.184 us/op
+                 p0.95:   32.704 us/op
+                 p0.99:   47.059 us/op
+                 p0.999:  144.064 us/op
+                 p0.9999: 1172.955 us/op
+                 p1.00:   1390.592 us/op
+
+Iteration   5: 26.223 ±(99.9%) 0.229 us/op
+                 p0.00:   24.576 us/op
+                 p0.50:   25.056 us/op
+                 p0.90:   27.904 us/op
+                 p0.95:   28.288 us/op
+                 p0.99:   33.856 us/op
+                 p0.999:  58.362 us/op
+                 p0.9999: 274.860 us/op
+                 p1.00:   1290.240 us/op
+
+
+# Run progress: 66.67% complete, ETA 00:00:16
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 33.823 ±(99.9%) 1.090 us/op
+# Warmup Iteration   2: 26.625 ±(99.9%) 0.282 us/op
+# Warmup Iteration   3: 26.422 ±(99.9%) 0.373 us/op
+Iteration   1: 26.389 ±(99.9%) 0.249 us/op
+                 p0.00:   24.704 us/op
+                 p0.50:   25.248 us/op
+                 p0.90:   28.096 us/op
+                 p0.95:   28.736 us/op
+                 p0.99:   32.896 us/op
+                 p0.999:  46.232 us/op
+                 p0.9999: 214.641 us/op
+                 p1.00:   1437.696 us/op
+
+Iteration   2: 26.410 ±(99.9%) 0.376 us/op
+                 p0.00:   24.640 us/op
+                 p0.50:   25.248 us/op
+                 p0.90:   28.064 us/op
+                 p0.95:   28.480 us/op
+                 p0.99:   32.480 us/op
+                 p0.999:  43.221 us/op
+                 p0.9999: 1460.106 us/op
+                 p1.00:   1638.400 us/op
+
+Iteration   3: 26.294 ±(99.9%) 0.284 us/op
+                 p0.00:   24.704 us/op
+                 p0.50:   25.184 us/op
+                 p0.90:   28.032 us/op
+                 p0.95:   28.224 us/op
+                 p0.99:   31.232 us/op
+                 p0.999:  39.098 us/op
+                 p0.9999: 209.964 us/op
+                 p1.00:   1656.832 us/op
+
+Iteration   4: 26.299 ±(99.9%) 0.280 us/op
+                 p0.00:   24.704 us/op
+                 p0.50:   25.248 us/op
+                 p0.90:   28.000 us/op
+                 p0.95:   28.224 us/op
+                 p0.99:   30.953 us/op
+                 p0.999:  39.652 us/op
+                 p0.9999: 218.637 us/op
+                 p1.00:   1628.160 us/op
+
+Iteration   5: 26.338 ±(99.9%) 0.170 us/op
+                 p0.00:   24.640 us/op
+                 p0.50:   25.280 us/op
+                 p0.90:   28.032 us/op
+                 p0.95:   28.288 us/op
+                 p0.99:   31.827 us/op
+                 p0.999:  42.487 us/op
+                 p0.9999: 630.280 us/op
+                 p1.00:   775.168 us/op
+
+
+# Run progress: 83.33% complete, ETA 00:00:08
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/pankajsharma/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 34.271 ±(99.9%) 1.083 us/op
+# Warmup Iteration   2: 26.856 ±(99.9%) 0.377 us/op
+# Warmup Iteration   3: 26.476 ±(99.9%) 0.383 us/op
+Iteration   1: 26.587 ±(99.9%) 0.436 us/op
+                 p0.00:   24.736 us/op
+                 p0.50:   25.344 us/op
+                 p0.90:   28.064 us/op
+                 p0.95:   28.344 us/op
+                 p0.99:   32.096 us/op
+                 p0.999:  42.633 us/op
+                 p0.9999: 1440.458 us/op
+                 p1.00:   1570.816 us/op
+
+Iteration   2: 26.400 ±(99.9%) 0.240 us/op
+                 p0.00:   24.736 us/op
+                 p0.50:   25.344 us/op
+                 p0.90:   28.096 us/op
+                 p0.95:   28.352 us/op
+                 p0.99:   30.814 us/op
+                 p0.999:  39.485 us/op
+                 p0.9999: 206.265 us/op
+                 p1.00:   1388.544 us/op
+
+Iteration   3: 26.751 ±(99.9%) 0.401 us/op
+                 p0.00:   24.736 us/op
+                 p0.50:   25.536 us/op
+                 p0.90:   28.416 us/op
+                 p0.95:   29.280 us/op
+                 p0.99:   33.729 us/op
+                 p0.999:  42.652 us/op
+                 p0.9999: 1608.183 us/op
+                 p1.00:   1656.832 us/op
+
+Iteration   4: 26.593 ±(99.9%) 0.418 us/op
+                 p0.00:   24.768 us/op
+                 p0.50:   25.536 us/op
+                 p0.90:   28.096 us/op
+                 p0.95:   28.416 us/op
+                 p0.99:   32.736 us/op
+                 p0.999:  43.439 us/op
+                 p0.9999: 1529.002 us/op
+                 p1.00:   1910.784 us/op
+
+Iteration   5: 26.607 ±(99.9%) 0.285 us/op
+                 p0.00:   24.704 us/op
+                 p0.50:   25.440 us/op
+                 p0.90:   28.160 us/op
+                 p0.95:   28.480 us/op
+                 p0.99:   32.636 us/op
+                 p0.999:  74.829 us/op
+                 p0.9999: 849.305 us/op
+                 p1.00:   1390.592 us/op
+
+
+
+Result "com.example.bank.mandate.MandateCheckBenchmark.decodeOnly":
+  N = 284254
+  mean =     26.503 ±(99.9%) 0.088 us/op
+
+  Histogram, us/op:
+    [   0.000,  125.000) = 284181 
+    [ 125.000,  250.000) = 38 
+    [ 250.000,  375.000) = 7 
+    [ 375.000,  500.000) = 1 
+    [ 500.000,  625.000) = 1 
+    [ 625.000,  750.000) = 0 
+    [ 750.000,  875.000) = 2 
+    [ 875.000, 1000.000) = 0 
+    [1000.000, 1125.000) = 0 
+    [1125.000, 1250.000) = 3 
+    [1250.000, 1375.000) = 1 
+    [1375.000, 1500.000) = 9 
+    [1500.000, 1625.000) = 2 
+    [1625.000, 1750.000) = 7 
+    [1750.000, 1875.000) = 1 
+
+  Percentiles, us/op:
+      p(0.0000) =     24.448 us/op
+     p(50.0000) =     25.248 us/op
+     p(90.0000) =     28.096 us/op
+     p(95.0000) =     28.640 us/op
+     p(99.0000) =     34.176 us/op
+     p(99.9000) =     62.623 us/op
+     p(99.9900) =    425.377 us/op
+     p(99.9990) =   1705.174 us/op
+     p(99.9999) =   1910.784 us/op
+    p(100.0000) =   1910.784 us/op
+
+
+# Run complete. Total time: 00:00:50
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                              Mode     Cnt     Score   Error  Units
+MandateCheckBenchmark.decodeAndCheckMandate          sample  281782    26.757 ± 0.088  us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.00    sample            24.864          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.50    sample            25.696          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.90    sample            28.832          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.95    sample            29.408          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.99    sample            35.776          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.999   sample            59.292          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p0.9999  sample           433.763          us/op
+MandateCheckBenchmark.decodeAndCheckMandate:p1.00    sample          1773.568          us/op
+MandateCheckBenchmark.decodeOnly                     sample  284254    26.503 ± 0.088  us/op
+MandateCheckBenchmark.decodeOnly:p0.00               sample            24.448          us/op
+MandateCheckBenchmark.decodeOnly:p0.50               sample            25.248          us/op
+MandateCheckBenchmark.decodeOnly:p0.90               sample            28.096          us/op
+MandateCheckBenchmark.decodeOnly:p0.95               sample            28.640          us/op
+MandateCheckBenchmark.decodeOnly:p0.99               sample            34.176          us/op
+MandateCheckBenchmark.decodeOnly:p0.999              sample            62.623          us/op
+MandateCheckBenchmark.decodeOnly:p0.9999             sample           425.377          us/op
+MandateCheckBenchmark.decodeOnly:p1.00               sample          1910.784          us/op
+
+Benchmark result is saved to results/mandate-check.json

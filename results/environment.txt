@@ -1,0 +1,9 @@
+Date:    2026-12-23T18:22:21Z
+Command: java org.openjdk.jmh.Main MandateCheckBenchmark -rf json -rff results/mandate-check.json
+OS:      Darwin 24.6.0 arm64
+CPU:     Apple M4 Pro, 14 cores
+Memory:  48 GB
+JDK:
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)

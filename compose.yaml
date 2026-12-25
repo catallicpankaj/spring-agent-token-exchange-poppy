@@ -1,0 +1,122 @@
+# Quick start: docker compose run --rm demo
+# See README.md for the rest.
+name: agent-mandate-demo
+
+x-app: &app
+  image: agent-mandate-demo:local
+  build:
+    context: .
+    target: runtime
+  init: true
+
+# Every service shares the network of the "localhost" container. That way http://localhost:9000 is
+# the same address for the services and for your browser. The token issuer has to match exactly.
+x-service: &service
+  <<: *app
+  network_mode: "service:localhost"
+  depends_on: [localhost]
+
+x-healthcheck: &healthcheck
+  interval: 30s
+  timeout: 2s
+  retries: 3
+  start_period: 60s
+  start_interval: 1s
+
+services:
+  localhost:
+    <<: *app
+    entrypoint: ["sleep", "infinity"]
+    ports: # Only reachable from this machine
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:8081:8081"
+      - "127.0.0.1:8082:8082"
+      - "127.0.0.1:8099:8099"
+      - "127.0.0.1:8280:8280"
+      - "127.0.0.1:8281:8281"
+      - "127.0.0.1:8282:8282"
+      - "127.0.0.1:8290:8290"
+
+  # ---- The fixed setup ----
+
+  auth-server:
+    <<: *service
+    command: ["auth-server.jar"]
+    environment:
+      BANK_TRANSFERLIMIT: ${TRANSFER_LIMIT:-500.00}
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/9000"]
+
+  transactions-service:
+    <<: *service
+    command: ["transactions-service.jar"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8081"]
+
+  payments-service:
+    <<: *service
+    command: ["payments-service.jar"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8082"]
+
+  agent-host:
+    <<: *service
+    command: ["agent-host.jar"]
+    environment:
+      SPRING_PROFILES_ACTIVE: ${AGENT_PROFILE:-default}
+      BANK_BEHAVIOR_ENABLED: ${BEHAVIOR_ENABLED:-true}
+      ANTHROPIC_API_KEY: # Passed on from your shell. Only the real-llm profile uses it
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8080"]
+
+  # ---- The two weak setups ----
+
+  transactions-trap:
+    <<: *service
+    command: ["transactions-service.jar", "--spring.profiles.active=trap"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8281"]
+
+  payments-trap:
+    <<: *service
+    command: ["payments-service.jar", "--spring.profiles.active=trap"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8282"]
+
+  agent-host-trap-1:
+    <<: *service
+    command: ["agent-host.jar", "--spring.profiles.active=trap-shared-credential"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8280"]
+
+  agent-host-trap-2:
+    <<: *service
+    command: ["agent-host.jar", "--spring.profiles.active=trap-over-scoped-token"]
+    healthcheck:
+      <<: *healthcheck
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/8290"]
+
+  # ---- Maya's personal agent. Starts with "docker compose run", not with "up" ----
+
+  demo:
+    <<: *app
+    profiles: [demo]
+    network_mode: "service:localhost"
+    entrypoint: ["java", "-Dagent.bind=0.0.0.0", "-jar", "demo.jar"]
+    depends_on:
+      auth-server: { condition: service_healthy }
+      transactions-service: { condition: service_healthy }
+      payments-service: { condition: service_healthy }
+      agent-host: { condition: service_healthy }
+      transactions-trap: { condition: service_healthy }
+      payments-trap: { condition: service_healthy }
+      agent-host-trap-1: { condition: service_healthy }
+      agent-host-trap-2: { condition: service_healthy }

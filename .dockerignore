@@ -1,0 +1,10 @@
+**/target
+.git
+.github
+.idea
+.vscode
+.DS_Store
+results
+*.md
+compose.yaml
+Dockerfile

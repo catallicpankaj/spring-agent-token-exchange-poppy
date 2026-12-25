@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: transactions-service
+
+bank:
+  issuer: http://localhost:9000
+  audience: transactions-service
+  trusted-actors: agent-host
+
+---
+# The old setup. It has its own port, so it can run next to the new one.
+spring:
+  config:
+    activate:
+      on-profile: trap
+
+server:
+  port: 8281
